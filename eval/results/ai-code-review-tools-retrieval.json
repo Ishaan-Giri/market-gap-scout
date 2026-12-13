@@ -1,0 +1,23 @@
+{
+ "market": "AI code review tools",
+ "chunks": 677,
+ "queries_scored": 22,
+ "modes": {
+  "bm25": {
+   "precision@5": 0.236,
+   "ndcg@5": 0.402
+  },
+  "dense": {
+   "precision@5": 0.309,
+   "ndcg@5": 0.407
+  },
+  "hybrid": {
+   "precision@5": 0.318,
+   "ndcg@5": 0.444
+  },
+  "rerank": {
+   "precision@5": 0.373,
+   "ndcg@5": 0.548
+  }
+ }
+}

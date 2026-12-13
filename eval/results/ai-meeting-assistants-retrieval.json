@@ -1,0 +1,23 @@
+{
+ "market": "AI meeting assistants",
+ "chunks": 957,
+ "queries_scored": 14,
+ "modes": {
+  "bm25": {
+   "precision@5": 0.229,
+   "ndcg@5": 0.433
+  },
+  "dense": {
+   "precision@5": 0.357,
+   "ndcg@5": 0.49
+  },
+  "hybrid": {
+   "precision@5": 0.329,
+   "ndcg@5": 0.49
+  },
+  "rerank": {
+   "precision@5": 0.371,
+   "ndcg@5": 0.559
+  }
+ }
+}
